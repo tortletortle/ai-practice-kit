@@ -6,20 +6,21 @@
 | --- | --- | --- |
 | `experience/` | 查阅实践方法、适用条件和验证步骤 | [AI 协作调试：先判断失败能否复现](experience/verify-before-fixing.md) |
 | `skills/` | 给支持 `SKILL.md` 的智能体加载完整工作流程 | [高质量 PDF 制作](skills/high-quality-pdf/SKILL.md) · [逐页验收细则](skills/high-quality-pdf/references/pdf-review.md) |
-| `prompts/` | 复制提示词完成一次具体任务 | [中文教学 PDF](prompts/chinese-pdf.md) |
+| `prompts/` | 复制提示词完成一次具体任务 | [中文教学 PDF](prompts/chinese-pdf.md) · [单 AI、清单式工程协作](prompts/stepwise-engineering-workflow.md) |
 
 ## 实践索引
 
 - [先查根因，再决定改哪里](experience/trace-root-causes.md) · 用构建产物异常变大演示如何定位问题。
 - [用验收结果衡量长任务执行力](experience/long-running-delivery.md) · 定义完成条件、诊断失败、恢复执行、交付可验证成果。
 - [先核对工具规则，再解释现象](experience/evidence-first.md) · 区分观察、推断和不确定之处。
-- [AI 协作系统提示词](prompts/system-prompt.md) · 汇总长期适用的判断、执行、学习和交付规则。
+- [AI 协作系统提示词](prompts/system-prompt.md) · 汇总长期适用的判断、执行、学习和交付规则，默认单主线、清单式推进。
 - [让 AI 排查根因并交付验证结果](prompts/ai-debug-and-deliver.md) · 可直接填入项目背景和验收条件。
+- [单 AI、清单式工程协作](prompts/stepwise-engineering-workflow.md) · 将工程目标拆成可验收的小步骤，逐项打勾推进。
 
 ## 更多实践
 
 - [按阶段分配模型与工具](experience/model-routing-and-handoff.md)
-- [独立探索与多智能体汇总](experience/independent-exploration.md)
+- [独立探索与多智能体汇总](experience/independent-exploration.md)（按需参考，非默认开发方式）
 - [研发立项、实验与产品形态](experience/research-and-project-scope.md)
 - [游戏中的贴图、教程与界面空间](experience/game-ui-and-art.md)
 - [用 AI 提示、诊断和复测](experience/ai-assisted-learning.md)
